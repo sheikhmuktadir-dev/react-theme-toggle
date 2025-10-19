@@ -1,0 +1,28 @@
+.themeSection {
+  position: relative;
+  max-width: 100%;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.themeButton {
+  position: relative;
+  height: 50px;
+  background: transparent;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  color: var(--body-color);
+  cursor: pointer;
+  border: 1px solid #e0e0e0;
+  border-radius: 200px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px,
+    rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
+  font-size: 20px;
+  padding: 0 40px;
+}
